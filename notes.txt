@@ -1,0 +1,4 @@
+Sample test notes:
+1. Initialize a git repository
+2. Stage and commit files
+3. Create a branch and test merging
